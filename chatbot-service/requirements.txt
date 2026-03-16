@@ -1,0 +1,8 @@
+mcp
+fastapi
+uvicorn
+sqlmodel
+psycopg2-binary
+python-dotenv
+google-generativeai
+pydantic
